@@ -1,3 +1,3 @@
-# New listings — 2026-12-20
+# New listings — 2026-12-21
 
 _No new listings since last run._
