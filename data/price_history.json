@@ -109,6 +109,12 @@
       "price": 199000
     }
   ],
+  "https://www.controller.com/listing/for-sale/234296005/2012-aviat-husky-a-1c-180-piston-single-aircraft": [
+    {
+      "date": "2026-12-23",
+      "price": 259000
+    }
+  ],
   "https://www.controller.com/listing/for-sale/235218687/2005-aviat-husky-a-1b-180-piston-single-aircraft": [
     {
       "date": "2026-08-21",
@@ -1643,6 +1649,10 @@
     {
       "date": "2026-12-22",
       "price": 587799
+    },
+    {
+      "date": "2026-12-23",
+      "price": 587239
     }
   ],
   "https://www.controller.com/listing/for-sale/262120423/2010-aviat-husky-a-1c-180-piston-single-aircraft": [
