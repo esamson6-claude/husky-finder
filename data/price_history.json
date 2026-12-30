@@ -143,6 +143,12 @@
       "price": 310000
     }
   ],
+  "https://www.controller.com/listing/for-sale/241871957/2024-aviat-husky-a-1c-200-piston-single-aircraft": [
+    {
+      "date": "2026-12-30",
+      "price": 480000
+    }
+  ],
   "https://www.controller.com/listing/for-sale/245855239/1986-maule-m5-180c-piston-single-aircraft": [
     {
       "date": "2026-07-30",
@@ -1673,6 +1679,10 @@
     {
       "date": "2026-12-29",
       "price": 586714
+    },
+    {
+      "date": "2026-12-30",
+      "price": 584455
     }
   ],
   "https://www.controller.com/listing/for-sale/262120423/2010-aviat-husky-a-1c-180-piston-single-aircraft": [
