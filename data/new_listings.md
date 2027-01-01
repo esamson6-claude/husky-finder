@@ -1,6 +1,3 @@
-# New listings — 2026-12-31
+# New listings — 2027-01-01
 
-1 new listings:
-
-- **2024 Aviat Husky Husky A-1C-200** — $480,000 —  —  — _aviat_  
-  https://aviataircraft.com/husky-aircraft-used-inventory/#N52RF
+_No new listings since last run._
